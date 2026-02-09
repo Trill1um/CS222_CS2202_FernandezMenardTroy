@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace CS2202_Output.Exercises.Input_and_Output.Exercise2
+namespace CS2202_Output.Ferandez_Menard_Troy_V.Exercises.Input_and_Output.Exercise2
 {
     internal class CurrencyConverter
     {
