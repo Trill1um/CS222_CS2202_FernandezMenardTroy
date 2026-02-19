@@ -11,17 +11,18 @@ using CS2202_Output.Ferandez_Menard_Troy_V.Exercises.Input_and_Output.Exercise2;
 //CurrencyConverter converter = new();
 //converter.Run();
 
-void testPentagon()
+void testPentagon1()
 {
-    Console.WriteLine("Testing Pentagon...");
     Pentagon p1 = new();
-    Pentagon p2 = new(5);
-
     Console.WriteLine("Pentagon p1");
     Console.WriteLine("--------------------------");
     p1.Display();
+}
 
-    Console.WriteLine("\nPentagon p2");
+void testPentagon2()
+{
+    Pentagon p2 = new(5);
+    Console.WriteLine("Pentagon p2");
     Console.WriteLine("--------------------------");
     p2.Display();
 }
@@ -69,6 +70,8 @@ void TestSong()
 
 }
 
-testPentagon();
-Console.WriteLine();
+//testPentagon1();
+//Console.WriteLine();
+//testPentagon2();
+//Console.WriteLine();
 TestSong();
