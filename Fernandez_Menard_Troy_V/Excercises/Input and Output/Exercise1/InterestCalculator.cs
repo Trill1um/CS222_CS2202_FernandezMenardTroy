@@ -8,19 +8,23 @@ namespace CS2202_Output.Ferandez_Menard_Troy_V.Exercises.Input_and_Output.Exerci
     {
         public void Run()
         {
-            try
+            double principle_amount = TryRead<double>("Enter principal amount: ");
+            double rate_of_interest = TryRead<double>("Enter rate of interest: ");
+            int years = TryRead<int>("Enter time in years: ");
+            double interest = (principle_amount * rate_of_interest * years) / 100;
+            Console.WriteLine($"Simple Interest: {interest:N2}");
+        }
+
+        private T TryRead<T>(string msg) where T : IParsable<T>
+        {
+            T value;
+            Console.Write(msg);
+            while (!T.TryParse(Console.ReadLine()!, null, out value!))
             {
-                Console.Write("Enter principal amount: ");
-                double principle_amount = double.Parse(Console.ReadLine()!);
-                Console.Write("Enter rate of interest: ");
-                double rate_of_interest = double.Parse(Console.ReadLine()!);
-                Console.Write("Enter time in years: ");
-                int years = int.Parse(Console.ReadLine()!);
-                double interest = (principle_amount * rate_of_interest * years) / 100;
-                Console.WriteLine($"Simple Interest: {interest:N2}");
-            } catch {
-                Console.WriteLine("Invalid Input! Ending Program...");
+                Console.WriteLine("Invalid Input!!!");
+                Console.Write(msg);
             }
+            return value;
         }
     }
 }
